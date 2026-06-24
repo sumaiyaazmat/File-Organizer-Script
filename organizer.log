@@ -1,0 +1,7 @@
+[2026-06-24 12:08:34] Starting file organization in '.' using mode: 'type'
+[2026-06-24 12:08:34] Finished organization pass. Total files moved: 0
+[2026-06-24 12:16:54] Starting file organization in '.' using mode: 'type'
+[2026-06-24 12:16:54] Moving 'document.pdf' -> 'Documents/'
+[2026-06-24 12:16:54] Moving 'img.jpg' -> 'Images/'
+[2026-06-24 12:16:54] Moving 'music.mp3' -> 'Audio/'
+[2026-06-24 12:16:54] Finished organization pass. Total files moved: 3
